@@ -1,0 +1,13 @@
+{
+  "apps": [
+    {
+      "name": "Photo AI Studio",
+      "path": "ios-photo-ai-studio",
+      "framework": "swift",
+      "settings": {
+        "swiftSibling": false
+      }
+    }
+  ],
+  "$schema": "https://rork.com/schema/rork.json"
+}
